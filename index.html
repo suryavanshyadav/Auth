@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landing — Login / Signup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="brand">
+        <h1>ProTrader</h1>
+        <p>Securely sign in or create an account — built for Web3-ready apps.</p>
+      </div>
+
+      <div class="card">
+        <div class="toggle">
+          <button id="show-login" class="active">Login</button>
+          <button id="show-signup">Sign up</button>
+        </div>
+
+        <!-- Login form -->
+        <form id="login-form" class="form active" novalidate>
+          <h2>Welcome back</h2>
+
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" placeholder="••••••••" required minlength="6" />
+
+          <div class="row between">
+            <label class="inline">
+              <input type="checkbox" name="remember" /> Remember me
+            </label>
+            <a href="#" class="link">Forgot?</a>
+          </div>
+
+          <button class="btn primary" type="submit">Login</button>
+
+          <div class="divider">or</div>
+
+          <button id="connect-wallet-login" class="btn outline" type="button">Connect Wallet</button>
+        </form>
+
+        <!-- Signup form -->
+        <form id="signup-form" class="form" novalidate>
+          <h2>Create account</h2>
+
+          <label for="signup-name">Full name</label>
+          <input id="signup-name" name="name" type="text" placeholder="Jane Doe" required />
+
+          <label for="signup-email">Email</label>
+          <input id="signup-email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" placeholder="Choose a password" required minlength="6" />
+
+          <label for="signup-confirm">Confirm password</label>
+          <input id="signup-confirm" name="confirm" type="password" placeholder="Repeat password" required minlength="6" />
+
+          <button class="btn primary" type="submit">Sign up</button>
+
+          <div class="divider">or</div>
+
+          <button id="connect-wallet-signup" class="btn outline" type="button">Connect Wallet</button>
+        </form>
+
+        <p class="wallet-status" id="wallet-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Built with accessibility and Web3 in mind. © <span id="year"></span> ProTrader</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
